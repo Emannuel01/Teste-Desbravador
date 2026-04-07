@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "cypress": "^15.13.0",
+    "yarn": "^1.22.22"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "name": "Y",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Icaro Emannuel",
+  "license": "MIT"
+}
